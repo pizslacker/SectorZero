@@ -1,7 +1,5 @@
-# ==============================================================================
-# SectorZero - Bare-Metal x86 Bootloader & Minimal C Kernel (GPLv3)
-# Copyright (C) k!M/pizslacker 2026
-# ==============================================================================
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 k!M/pizslacker
 
 CC      := gcc
 LD      := ld

@@ -47,7 +47,7 @@ sudo pacman -S base-devel nasm qemu-system-x86 lib32-glibc
 
 ```text
 .
-├── LICENSE           # GPLv3 license
+├── LICENSE           # MIT license
 ├── Makefile          # Build recipes and QEMU run targets
 ├── README.md         # Documentation
 ├── boot.asm          # 16-bit Real Mode MBR bootloader + GDT setup
@@ -114,6 +114,6 @@ make clean
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0 (GPLv3). See the [LICENSE](LICENSE) file for the full license text.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 Copyright (C) k!M/pizslacker 2026
